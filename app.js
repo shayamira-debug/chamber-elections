@@ -78,12 +78,13 @@ function card(r){
  const box=add(list,'article','');
  add(box,'h2',r.company_name);
  add(box,'div',[r.first_name?.trim(),r.last_name?.trim()].filter(Boolean).join(' ')||'נציג לא הוגדר');
- const f=add(box,'footer',''), b=add(f,'button',r.company_number);
+ const display=String(r.company_number).replace(/^([0-9]{3})([0-9]{3})([0-9]{3})$/, '$1 - $2 - $3');
+ const f=add(box,'footer',''), b=add(f,'button',display);
  b.setAttribute('aria-label','העתקת ח.פ. '+r.company_number);
  b.onclick=async()=>{
  try{await navigator.clipboard.writeText(r.company_number);b.textContent='הועתק ✓'}
  catch{const range=document.createRange();range.selectNodeContents(b);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);msg.textContent='סמנו את המספר והעתיקו ידנית'}
- setTimeout(()=>b.textContent=r.company_number,1300)
+ setTimeout(()=>b.textContent=display,1300)
  };
  const v=r.voting_status?.trim();
  if(v==='כן')add(f,'small','✓ זכאי להצבעה','yes');
