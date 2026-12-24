@@ -1,0 +1,24 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6faff"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://dnndpkyggfjvapnlavhf.supabase.co; base-uri 'none'; form-action 'none'">
+<title>איתור חברה | לשכת המסחר</title>
+<link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="192.png"><link rel="icon" href="192.png">
+<main>
+<section id="login">
+<img src="logo.svg" width="110" alt="">
+<h1>לשכת המסחר</h1><strong>בחירות 2026</strong>
+<form id="form">
+<label>דואר אלקטרוני<input id="mail" dir="ltr" type="email" required autocomplete="username"></label>
+<label>סיסמה<input id="pass" dir="ltr" type="password" required autocomplete="current-password"></label>
+<button id="enter">כניסה למערכת</button>
+<p role="alert" id="error"></p>
+</form></section>
+<section hidden id="app">
+<header><img src="logo.svg" width="41" alt="">לשכת המסחר<button id="exit">יציאה</button></header>
+<h1>איתור חברה</h1>
+<div class="field"><i></i><input id="query" aria-label="חיפוש" placeholder="שם חברה, נציג או ח.פ." maxlength="100" enterkeyhint="search" autocomplete="off"><button hidden id="clear" aria-label="ניקוי חיפוש">×</button></div>
+<nav><button data-mode="all" aria-pressed="true">הכל</button><button data-mode="companies" aria-pressed="false">חברות</button><button data-mode="representatives" aria-pressed="false">נציגים</button></nav>
+<div id="intro"><img src="city.svg" alt="">הקלידו לפחות שני תווים</div>
+<p id="status" role="status"></p><div id="list"></div>
+</section></main><script src="app.js"></script></html>
