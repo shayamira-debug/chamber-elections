@@ -3,7 +3,7 @@
 <meta name="theme-color" content="#f6faff"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://dnndpkyggfjvapnlavhf.supabase.co; base-uri 'none'; form-action 'none'">
 <title>איתור חברה | לשכת המסחר</title>
-<link rel="stylesheet" href="style.css?v=102"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="chamber192.png"><link rel="icon" href="chamber192.png">
+<link rel="stylesheet" href="style.css?v=103"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="chamber192.png"><link rel="icon" href="chamber192.png">
 <main>
 <section id="login">
 <img src="chamber.webp" width="313" alt="איגוד לשכות המסחר">
@@ -11,7 +11,7 @@
 <form id="form">
 <label>דואר אלקטרוני<input id="mail" dir="ltr" type="email" required autocomplete="username"></label>
 <label>סיסמה<input id="pass" dir="ltr" type="password" required autocomplete="current-password"></label>
-<button id="enter">כניסה למערכת</button>
+<label class="remember"><input id="remember" type="checkbox" checked>השאר אותי מחובר במכשיר הזה</label><button id="enter">כניסה למערכת</button>
 <p role="alert" id="error"></p>
 </form></section>
 <section hidden id="app">
@@ -21,4 +21,4 @@
 <nav><button data-mode="all" aria-pressed="true">הכל</button><button data-mode="companies" aria-pressed="false">חברות</button><button data-mode="representatives" aria-pressed="false">נציגים</button></nav>
 <div id="intro"><img src="city.svg" alt="">הקלידו לפחות שני תווים</div>
 <p id="status" role="status"></p><div id="list"></div>
-</section></main><script src="app.js"></script></html>
+</section></main><script src="app.js?v=103"></script></html>
